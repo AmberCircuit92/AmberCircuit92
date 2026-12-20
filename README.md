@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm AmberCircuit92 ✨
 
-<!--
-**AmberCircuit92/AmberCircuit92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer. First, solve the problem. Then write the code.
 
-Here are some ideas to get you started:
+I'm a Android developer. Terminal dweller. Writing from Philadelphia, PA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🌱 Learning Turkish and Czech
+- 🗣️ Learning Swedish & Portuguese
+- 📍 Based in Philadelphia, PA
+- 🔭 Currently building a small CLI tool
+
+## Currently
+
+- 🔨 Building an open-source library
+- 🧪 Exploring Linux
+
+## Away from the keyboard
+
+- Big on robotics
+- Usually outside when the weather cooperates
+
+## Things I build with
+
+- `Python & PyTorch`
+- `R`
+- `C`
+- `C++ & Python`
+- `Ruby`
+- `Python & Django`
+
+_Cheers!_
